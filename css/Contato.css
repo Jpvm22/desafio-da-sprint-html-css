@@ -1,0 +1,115 @@
+.contatoPagina {
+    display: flex;
+    max-width: 900px;
+    margin: 30px auto;
+    gap: 40px;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.contato-imagem{
+    flex: 1;
+    min-width: 0;
+}
+
+.contato-imagem img {
+    width: 100%;
+    height: auto;
+}
+
+.formularioContainer{
+    max-width: 300px;
+    margin: 10px auto;
+    padding: 10px;
+}
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.formulario h3{
+    color: #000;
+    text-align: left;
+    margin-bottom: 5px;
+    font-size: 1.3rem;
+}
+
+.inputGrupo {
+    position: relative;
+}
+
+.inputGrupo input,
+.inputGrupo select,
+.inputGrupo textarea{
+    width: 100%;
+    padding: 20px 15px;
+    border: 2px solid #1351d8;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    background-color: #f6faf2;
+    transition: all 0.3s ease;
+   
+}
+
+.inputGrupo input:focus,
+.inputGrupo select:focus,
+.inputGrupo textarea:focus{
+    border-color: #00274C;
+    outline: none;
+    background-color: #fff;
+    box-shadow: 0 0 0 2px rgb(0, 39, 76, 0.1);
+}
+
+.inputGrupo select {
+    appearance: none;
+    -webkit-appearance: none;
+    color: #555;
+    padding: 20px 80px;
+}
+
+.inputGrupo textarea {
+    resize: vertical;
+    min-height: 50px;
+    border-radius: 7px;
+}
+
+.submit-botao{
+    background-color: #1351d8;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 10px auto 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    max-width: 200px;
+}
+
+.submit-botao:hover{
+    background-color: #00274c;
+    color: white;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px){
+    .contatoPagina{    
+        flex-direction: column;
+        color: white;
+        transform:  translateY(-2px);
+ }
+    .formularioContainer{
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+    }
+
+
+}
+
